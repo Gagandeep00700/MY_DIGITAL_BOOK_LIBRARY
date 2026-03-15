@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <section class="nav-left-part">
+            <img src="images/unnamed.jpg" alt="">
+            <h1>MY DIGITAL BOOK LIBRARY</h1>
+        </section>
+        <section class="nav-right-part">
+            <h2>Status Bar</h2>
+            <div class="Counter">
+                <p id="totalBooks"> TOTAL BOOKS: <span id="totalBooksSpan">0</span></p>
+                <p id="booksRead"> BOOKS READ: <span id="booksReadSpan">0</span></p>
+            </div>
+        </section>
+    </nav>
+    <main>
+        <form action="">
+            <h2>ADD NEW BOOK</h2>
+            <label for="title">Book Title</label>
+            <input type="text" placeholder="C++" id="title">
+            <label for="author">Book Author</label>
+            <input type="text" placeholder="Bala-guru-swammy" id="author">
+            <!-- <input type="file" accept="image/*" > -->
+            <button type="submit" id="AddBook">ADD TO LIBRARY</button>
+        </form>
+        <section class="Library-collection">
+            <h2>Library-collection</h2>
+            <section id="Books">
+
+            </section>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
